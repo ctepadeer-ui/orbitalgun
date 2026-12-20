@@ -1,0 +1,5 @@
+itemGroup.orbitalcannon=Orbital Cannon
+tile.orbital_beacon.name=Orbital Beacon
+item.target_remote.name=Orbital Target Remote
+item.kinetic_rod.name=Kinetic Rod
+entity.orbital_rod.name=Orbital Kinetic Rod

@@ -1,0 +1,5 @@
+itemGroup.orbitalcannon=Орбітальна пушка
+tile.orbital_beacon.name=Блок орбітального маяка
+item.target_remote.name=Ручний цілевказівник
+item.kinetic_rod.name=Кінетичний снаряд «Спис»
+entity.orbital_rod.name=Орбітальний снаряд

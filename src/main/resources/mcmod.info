@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "orbitalcannon",
+    "name": "Orbital Cannon",
+    "description": "Call kinetic, ion, and EMP orbital strikes using a remote or redstone beacon.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "authorList": ["OrbitalCannonTeam"],
+    "credits": "Built for Minecraft 1.12.2 Forge",
+    "dependencies": []
+  }
+]

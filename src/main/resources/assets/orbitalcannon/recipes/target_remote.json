@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GCG",
+    "IBI",
+    "RER"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "C": { "item": "minecraft:glass_pane" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "B": { "item": "minecraft:stone_button" },
+    "R": { "item": "minecraft:redstone" },
+    "E": { "item": "minecraft:ender_eye" }
+  },
+  "result": {
+    "item": "orbitalcannon:target_remote",
+    "count": 1
+  }
+}
